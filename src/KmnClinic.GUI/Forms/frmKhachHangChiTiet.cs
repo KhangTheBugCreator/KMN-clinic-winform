@@ -1,5 +1,6 @@
 using KmnClinic.BUS;
 using KmnClinic.DTO;
+using KmnClinic.GUI.Theme;
 
 namespace KmnClinic.GUI.Forms;
 
@@ -16,6 +17,7 @@ public partial class frmKhachHangChiTiet : Form
     public frmKhachHangChiTiet(KhachHangDTO? kh, string? sdtGoiY = null)
     {
         InitializeComponent();
+        GiaoDien.ApDung(this);
         _kh = kh;
         dtpNgaySinh.MaxDate = DateTime.Today;
         cboGioiTinh.Items.AddRange(KhachHangBUS.GioiTinh); // Nam, Nữ, Khác (Khác lưu NULL)

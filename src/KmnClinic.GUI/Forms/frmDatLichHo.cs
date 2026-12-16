@@ -1,5 +1,6 @@
 using KmnClinic.BUS;
 using KmnClinic.DTO;
+using KmnClinic.GUI.Theme;
 
 namespace KmnClinic.GUI.Forms;
 
@@ -26,6 +27,7 @@ public partial class frmDatLichHo : Form
     public frmDatLichHo()
     {
         InitializeComponent();
+        GiaoDien.ApDung(this);
         cboGioiTinh.SelectedIndex = 0;
         dtpNgaySinh.MaxDate = DateTime.Today;
         dtpNgaySinh.Value = new DateTime(1990, 1, 1);

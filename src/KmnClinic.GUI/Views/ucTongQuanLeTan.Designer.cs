@@ -44,8 +44,8 @@ partial class ucTongQuanLeTan
         flpThe.Controls.Add(theBacSi);
         flpThe.Dock = DockStyle.Top;
         flpThe.Name = "flpThe";
-        flpThe.Padding = new Padding(0, 0, 0, 8);
-        flpThe.Size = new Size(1000, 90);
+        flpThe.Padding = new Padding(0, 0, 0, 12);
+        flpThe.Size = new Size(1000, 98);
         flpThe.WrapContents = false;
         theChoXacNhan.Name = "theChoXacNhan"; theChoXacNhan.TieuDe = "Lịch chờ xác nhận"; theChoXacNhan.Size = new Size(158, 80);
         theHenHomNay.Name = "theHenHomNay"; theHenHomNay.TieuDe = "Lịch hẹn hôm nay"; theHenHomNay.Size = new Size(158, 80);

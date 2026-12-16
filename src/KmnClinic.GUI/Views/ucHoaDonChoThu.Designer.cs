@@ -47,8 +47,8 @@ partial class ucHoaDonChoThu
         flpThe.Controls.Add(theCuaToi);
         flpThe.Dock = DockStyle.Top;
         flpThe.Name = "flpThe";
-        flpThe.Size = new Size(1000, 90);
-        flpThe.Padding = new Padding(0, 0, 0, 8);
+        flpThe.Size = new Size(1000, 98);
+        flpThe.Padding = new Padding(0, 0, 0, 12);
         flpThe.WrapContents = false;
         theChoThu.Name = "theChoThu"; theChoThu.TieuDe = "Hóa đơn chờ thu";         theTienCho.Name = "theTienCho"; theTienCho.TieuDe = "Tổng tiền chờ thu";         theDaThu.Name = "theDaThu"; theDaThu.TieuDe = "Doanh thu hôm nay";
         theCuaToi.Name = "theCuaToi"; theCuaToi.TieuDe = "Tôi đã thu hôm nay";

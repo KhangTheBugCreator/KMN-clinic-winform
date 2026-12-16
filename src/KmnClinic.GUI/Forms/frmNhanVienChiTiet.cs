@@ -1,5 +1,6 @@
 using KmnClinic.BUS;
 using KmnClinic.DTO;
+using KmnClinic.GUI.Theme;
 
 namespace KmnClinic.GUI.Forms;
 
@@ -18,6 +19,7 @@ public partial class frmNhanVienChiTiet : Form
     public frmNhanVienChiTiet(NhanVienDTO? nv, List<KhoaDTO> dsKhoa)
     {
         InitializeComponent();
+        GiaoDien.ApDung(this);
         _nv = nv;
         cboChucVu.Items.AddRange(ChucVu.TatCa);
         cboKhoa.DisplayMember = nameof(KhoaDTO.TenKhoa);

@@ -19,6 +19,7 @@ public partial class frmThuTien : Form
     public frmThuTien(string maHoaDon)
     {
         InitializeComponent();
+        GiaoDien.ApDung(this);
         _ma = maHoaDon;
         GiaoDien.Luoi(dgvChiTiet);
     }
