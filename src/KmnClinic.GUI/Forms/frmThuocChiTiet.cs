@@ -1,5 +1,6 @@
 using KmnClinic.BUS;
 using KmnClinic.DTO;
+using KmnClinic.GUI.Theme;
 
 namespace KmnClinic.GUI.Forms;
 
@@ -18,6 +19,7 @@ public partial class frmThuocChiTiet : Form
     public frmThuocChiTiet(ThuocDTO? thuoc)
     {
         InitializeComponent();
+        GiaoDien.ApDung(this);
         _thuoc = thuoc;
         if (thuoc is null)
         {

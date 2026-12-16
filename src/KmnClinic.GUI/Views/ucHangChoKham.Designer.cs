@@ -47,8 +47,8 @@ partial class ucHangChoKham
         flpThe.Controls.Add(theCa);
         flpThe.Dock = DockStyle.Top;
         flpThe.Name = "flpThe";
-        flpThe.Size = new Size(1000, 90);
-        flpThe.Padding = new Padding(0, 0, 0, 8);
+        flpThe.Size = new Size(1000, 98);
+        flpThe.Padding = new Padding(0, 0, 0, 12);
         flpThe.WrapContents = false;
         theCho.Name = "theCho"; theCho.TieuDe = "Đang chờ khám";         theDang.Name = "theDang"; theDang.TieuDe = "Đang khám";         theXong.Name = "theXong"; theXong.TieuDe = "Đã hoàn tất hôm nay";
         theCa.Name = "theCa"; theCa.TieuDe = "Ca trực hôm nay";
