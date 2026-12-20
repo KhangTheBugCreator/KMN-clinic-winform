@@ -41,8 +41,8 @@ partial class ucTongQuanQuanTri
         flpThe.Controls.Add(theThuoc);
         flpThe.Dock = DockStyle.Top;
         flpThe.Name = "flpThe";
-        flpThe.Size = new Size(1000, 90);
-        flpThe.Padding = new Padding(0, 0, 0, 8);
+        flpThe.Size = new Size(1000, 98);
+        flpThe.Padding = new Padding(0, 0, 0, 12);
         flpThe.WrapContents = false;
         //
         // các thẻ số liệu

@@ -23,6 +23,7 @@ public partial class frmKhamBenh : Form
     public frmKhamBenh(string maHoSo)
     {
         InitializeComponent();
+        GiaoDien.ApDung(this);
         _maHoSo = maHoSo;
         GiaoDien.Luoi(dgvLanTruoc);
         GiaoDien.Luoi(dgvDonThuoc);

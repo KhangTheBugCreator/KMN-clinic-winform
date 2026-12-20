@@ -1,4 +1,5 @@
 using KmnClinic.BUS;
+using KmnClinic.GUI.Theme;
 
 namespace KmnClinic.GUI.Forms;
 
@@ -10,6 +11,7 @@ public partial class frmDoiMatKhau : Form
     public frmDoiMatKhau()
     {
         InitializeComponent();
+        GiaoDien.ApDung(this);
         lblTaiKhoan.Text = $"{PhienDangNhap.NhanVien?.HoTenNv} ({PhienDangNhap.NhanVien?.SdtNv})";
     }
 

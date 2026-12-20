@@ -1,5 +1,6 @@
 using KmnClinic.BUS;
 using KmnClinic.DTO;
+using KmnClinic.GUI.Theme;
 
 namespace KmnClinic.GUI.Forms;
 
@@ -25,6 +26,7 @@ public partial class frmXepLich : Form
     public frmXepLich(LichLamViecDTO? lich, DateTime? ngay = null, string? maPhong = null, string? maCa = null)
     {
         InitializeComponent();
+        GiaoDien.ApDung(this);
         _lich = lich;
         _phong = new PhongBUS().DanhSach();
         _maPhongChon = lich?.MaPhong ?? maPhong;
